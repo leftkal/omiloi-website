@@ -8,8 +8,8 @@ export interface ThirdLessonOrnament {
 export const thirdLessonOrnaments: ThirdLessonOrnament[] = [
   { title: 'Ο Σκούφος που Ξέχασε τα Κάλαντα', preview: 'carol-hat.webp', model: 'carol-hat.stl' },
   { title: 'Η Μπάλα-Κομήτης', preview: 'comet-bauble.webp', model: 'comet-bauble.stl' },
-  { title: 'Το Αστέρι με το Κόκκινο Καπέλο', preview: 'red-cap-star.webp', model: 'red-cap-star.stl' },
-  { title: 'Ο Αστερίας που Πάγωσε', preview: 'frosty-starfish.webp', model: 'frosty-starfish.stl' },
+  { title: 'Το Αστέρι με το Κόκκινο Καπέλο', preview: 'red-cap-star.webp', model: 'frosty-starfish.stl' },
+  { title: 'Ο Αστερίας που Πάγωσε', preview: 'frosty-starfish.webp', model: 'red-cap-star.stl' },
   { title: 'Τα Κεριά σε Μυστική Αποστολή', preview: 'candle-mission.webp', model: 'candle-mission.stl' },
   { title: 'Ο Χιονάνθρωπος στο Γυάλινο Διαμέρισμα', preview: 'snowman-apartment.webp', model: 'snowman-apartment.stl' },
   { title: 'Το Δεντράκι με Υπερωρίες', preview: 'tree-overtime.webp', model: 'tree-overtime.stl' },

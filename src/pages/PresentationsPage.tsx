@@ -5,11 +5,14 @@ const decks = [
   { id: 'intro', title: 'Γνωριμία με το Interactive 3D Lab', slides: '14 διαφάνειες', file: 'interactive-3d-lab-01.pptx' },
   { id: 'design', title: 'Εισαγωγή στο 3D Design', slides: '10 διαφάνειες', file: 'interactive-3d-lab-02.pptx' },
   { id: 'tinkercad-ornament', title: 'Tinkercad: Το δικό μου στολίδι', slides: '13 διαφάνειες', file: 'interactive-3d-lab-03.pptx' },
+  { id: 'creality-print', title: 'Εισαγωγή στον Slicer · Creality Print', slides: '19 διαφάνειες', file: 'interactive-3d-lab-04.pptx' },
 ]
 
 const usefulLinks = [
   { title: 'Η τάξη μας στο Tinkercad', description: 'Σύνδεση στην ψηφιακή τάξη του Ομίλου.', href: 'https://www.tinkercad.com/joinclass/S3J6HBFZU', primary: true },
   { title: 'Tinkercad Learning & Projects', description: 'Επίσημο υλικό για 3D σχεδιασμό και πρωτότυπα.', href: 'https://www.tinkercad.com/projects' },
+  { title: 'Creality Print', description: 'Λήψη του slicer για την προετοιμασία των μοντέλων μας για 3D εκτύπωση.', href: 'https://www.creality.com/pages/download-software' },
+  { title: 'Creality K2', description: 'Επίσημη σελίδα του 3D εκτυπωτή K2 με χαρακτηριστικά και πληροφορίες υποστήριξης.', href: 'https://www.creality.com/products/k2-series-3d-printer' },
   { title: 'Home Assistant', description: 'Επίσημη τεκμηρίωση εγκατάστασης σε Raspberry Pi.', href: 'https://www.home-assistant.io/installation/raspberrypi/' },
   { title: 'ESPHome', description: 'Επίσημη τεκμηρίωση για Native API και ESP32.', href: 'https://esphome.io/components/api/' },
   { title: 'ESP32 & WS2812 LED', description: 'Τεκμηρίωση για addressable RGB LED ταινίες.', href: 'https://esphome.io/components/light/esp32_rmt_led_strip/' },
