@@ -15,4 +15,11 @@ export const thirdLessonOrnaments: ThirdLessonOrnament[] = [
   { title: 'Το Δεντράκι με Υπερωρίες', preview: 'tree-overtime.webp', model: 'tree-overtime.stl' },
   { title: 'Το Μπλε Μυστήριο των Γιορτών', preview: 'blue-holiday-mystery.webp', model: 'blue-holiday-mystery.stl' },
   { title: 'Το Αστέρι που Έφαγε Όλες τις Ακτίνες', preview: 'starburst.webp', model: 'starburst.stl' },
+  { title: 'Το Δεντράκι που Έστειλε Ευχές', preview: 'wishing-tree.webp', model: 'wishing-tree.stl' },
+  { title: 'Τα Αστέρια που Έκαναν Πυραμίδα', preview: 'star-stack.webp', model: 'star-stack.stl' },
+  { title: 'Ο Άγιος Βασίλης που Ζητούσε Αγκαλιά', preview: 'santa-hug.webp', model: 'santa-hug.stl' },
+  { title: 'Το Αστέρι με την Παρέα του', preview: 'star-friends.webp', model: 'star-friends.stl' },
+  { title: 'Το Μετάλλιο των Χριστουγέννων', preview: 'christmas-medal.webp', model: 'christmas-medal.stl' },
+  { title: 'Ο Άγιος Βασίλης σε Λειτουργία Stealth', preview: 'stealth-santa.webp', model: 'stealth-santa.stl' },
+  { title: 'Η Μπάλα που Κέρδισε το Χρυσό Αστέρι', preview: 'gold-star-bauble.webp', model: 'gold-star-bauble.stl' },
 ]
