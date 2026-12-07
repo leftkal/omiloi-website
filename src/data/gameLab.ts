@@ -20,5 +20,6 @@ export const gameLabDecks = [
   { id: 'idea', title: 'Γνωριμία · Πρώτα βήματα', slides: '13 διαφάνειες', file: 'game-lab-01.pptx' },
   { id: 'godot', title: 'Godot · Πρώτη σκηνή', slides: '16 διαφάνειες', file: 'game-lab-02.pptx' },
   { id: 'character-movement', title: 'Godot · Κίνηση χαρακτήρα', slides: '18 διαφάνειες', file: 'game-lab-03.pptx' },
+  { id: 'collisions', title: 'Godot · Συγκρούσεις (Collisions)', slides: '19 διαφάνειες', file: 'game-lab-05.pptx' },
   { id: 'installation', title: 'Μίνι οδηγός εγκατάστασης Godot', slides: '9 διαφάνειες', file: 'game-lab-godot-installation.pptx' },
 ]
